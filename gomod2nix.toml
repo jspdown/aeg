@@ -18,12 +18,12 @@ schema = 3
     hash = 'sha256-9MTDdVjZMh1MJ5EH3HmAFrm24YqZayeMBgKwtaURZCc='
 
   [mod.'github.com/urfave/cli/v3']
-    version = 'v3.14.0'
-    hash = 'sha256-VJEDtT4Ue58CFynkrLybj1NzahhkuPmPURSKqhdimiA='
+    version = 'v3.16.0'
+    hash = 'sha256-kQyeU8xrf/FecY2GOcOe2DXX0uNvBQt+Lp7ZZxKPFT4='
 
   [mod.'go.yaml.in/yaml/v3']
-    version = 'v3.0.5'
-    hash = 'sha256-ygho+GU5kE7vPMx+dZYyNfCaeMjNxj66XmrcVf3afFE='
+    version = 'v3.0.6'
+    hash = 'sha256-4XBaZyVp0pU1FzRY+M/juXISzENKJ+v189aVvU0mvqM='
 
   [mod.'golang.org/x/sys']
     version = 'v0.49.0'
